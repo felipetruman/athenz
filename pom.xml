@@ -80,7 +80,7 @@
     <bouncycastle.version>1.64</bouncycastle.version>
     <aws.version>1.11.658</aws.version>
     <guava.version>28.1-jre</guava.version>
-    <logback.version>1.2.3</logback.version>
+    <logback.version>1.2.13</logback.version>
     <javax.version>3.1.0</javax.version>
     <javax.ws.version>2.1.1</javax.ws.version>
     <mockito.version>3.1.0</mockito.version>
@@ -222,7 +222,7 @@
     <dependency>
       <groupId>org.testng</groupId>
       <artifactId>testng</artifactId>
-      <version>7.0.0</version>
+      <version>7.5.1</version>
       <scope>test</scope>
     </dependency>
     <dependency>
